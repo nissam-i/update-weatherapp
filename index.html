@@ -1,39 +1,22 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Weather app</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            text-align: center;
-            margin-top: 50px;
-            background-color: aqua;
-        }
-        #city-input {
-            padding: 10px;
-            font-size: 16px;
-            width: 200px;
-            border-radius: 5px;
-        }
-        #get-weather-btn {
-            padding: 10px 20px;
-            font-size: 16px;
-            cursor: pointer;
-            border-radius: 5px;
-        }
-        #weather-result {
-            margin-top: 20px;
-            font-size: 18px;
-        }
-    </style>
-</head>
-<body>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
     <h1>Weather app🌡️☀️🌦️🌧️🌩️</h1>
-    <label for="city-input">Enter city name:</label>
-    <input type="text" id="city-input" placeholder="eg:-Bangalore">
-    <button id="get-weather-btn" style="background-color:greenyellow;">Get Weather</button>
-    <h1 id="weather-result">Temperature in Bangalore is 146'c , Humidity:49%</h1>
-</body>
+    <form>
+      <label for="city-input">Enter city name:</label>
+      <input type="text" id="city-input" placeholder="eg:-Bangalore" />
+      <button id="get-weather-btn" style="background-color: greenyellow">
+        Get Weather
+      </button>
+    </form>
+    <h1 id="weather-result">
+      Temperature in Bangalore is 146'c , Humidity:49%
+    </h1>
+  </body>
 </html>
